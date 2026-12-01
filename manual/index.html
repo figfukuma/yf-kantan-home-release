@@ -269,7 +269,7 @@
   <p class="when">知りたいところを開いてください。</p>
   <ul class="toc">
     <li><a href="#home"><span>1</span>ホーム画面のみかた</a></li>
-    <li><a href="#easy"><span>2</span>家族にすぐ電話したい</a></li>
+    <li><a href="#easy"><span>2</span>家族に電話したい（簡単電話）</a></li>
     <li><a href="#ai"><span>3</span>声で電話をかけたい（AI電話）</a></li>
     <li><a href="#incoming"><span>4</span>電話がかかってきた</a></li>
     <li><a href="#msg"><span>5</span>メッセージが届いた</a></li>
@@ -299,7 +299,7 @@
     </figure>
     <div>
       <ul class="legend">
-        <li><b>1</b><span><strong>簡単電話</strong>　赤いボタンを押すと、その人にすぐ電話がかかります。</span></li>
+        <li><b>1</b><span><strong>簡単電話</strong>　赤いボタンを押すと、その人に電話をかけられます。（かける前に確認が出ます）</span></li>
         <li><b>2</b><span><strong>電話</strong>　電話の履歴・連絡先・番号を押してかける画面です。</span></li>
         <li><b>3</b><span><strong>メッセージ</strong>　届いたメッセージを見たり、送ったりします。</span></li>
         <li><b>4</b><span><strong>AI電話</strong>　声で「〇〇さんに電話をかけて」と話すと電話できます。</span></li>
@@ -312,8 +312,8 @@
 </section>
 
 <section class="page" id="easy">
-  <h2><span class="no">2</span>家族にすぐ電話したい</h2>
-  <p class="when">「簡単電話」に登録した人には、ボタン1つで電話できます。</p>
+  <h2><span class="no">2</span>家族に電話したい（簡単電話）</h2>
+  <p class="when">「簡単電話」に登録した人には、番号を押さなくても電話できます。</p>
   <ol class="steps">
     <li class="step">
       <figure class="shot" style="--H:1129">
@@ -322,8 +322,18 @@
       </figure>
       <div class="say">
         <p class="big">電話したい人の<br><span class="key k-red">赤いボタン</span>を押します。</p>
-        <p>すぐに電話がかかります。</p>
-        <p>相手が出たら、そのままお話しください。話し終わったら <span class="key k-red">切る</span> を押します。</p>
+        <p>まだ電話はかかりません。確認の画面が出ます。</p>
+      </div>
+    </li>
+    <li class="step">
+      <figure class="shot" style="--H:1129">
+        <img src="img/easy_confirm.png" alt="電話しますか？の確認" width="720" height="1129">
+        <span class="ring" style="--x:358;--y:844;--w:258;--h:100"><b>2</b></span>
+      </figure>
+      <div class="say">
+        <p class="big">「〇〇さんに電話しますか？」と出ます。<br>名前を確かめて <span class="key k-blue">電話する</span> を押します。</p>
+        <p>電話がかかります。相手が出たら、そのままお話しください。話し終わったら <span class="key k-red">切る</span> を押します。</p>
+        <p>まちがえて押したときは <span class="key k-blue">やめる</span> を押せば、電話はかかりません。</p>
       </div>
     </li>
   </ol>
