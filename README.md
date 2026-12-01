@@ -9,6 +9,12 @@
 
 「Assets」の中にある `YFkantanHome-x.x.x.apk` をタップしてダウンロードします。
 
+## つかいかた（マニュアル）
+
+📖 **[画面つきのマニュアルを見る](https://figfukuma.github.io/yf-kantan-home-release/manual/)**（スマホでも読めます）
+
+🖨️ **[印刷用マニュアル（PDF）](https://figfukuma.github.io/yf-kantan-home-release/manual/YFkantanHome-manual.pdf)**　A4で印刷して、スマホの横に置いておけます。
+
 ## 主な機能
 
 - **ホーム画面**: 大きな時計と日付、よく使うアプリを大きなアイコンで表示
