@@ -179,6 +179,12 @@
     background: var(--blue); color: #fff; display: grid; place-items: center; font-size: 22px;
   }
   .toc a.fam span { background: #5d6b78; }
+  h2 .no.adv { background: #5d6b78; }
+  section.part { background: linear-gradient(135deg, #34424e, #5d6b78); color: #fff; }
+  section.part .when { color: #e6ebef; }
+  .part-label { margin: 0; font-size: 22px; letter-spacing: .2em; opacity: .85; }
+  .part-title { display: block; font-size: 40px; margin: 6px 0 14px; }
+  section.part .toc a { color: var(--ink); }
 
   .legend { margin: 12px 0 0; padding: 0; list-style: none; }
   .legend li { display: flex; gap: 12px; align-items: baseline; margin: 6px 0; }
@@ -245,6 +251,10 @@
     .ring { border-width: 3.5px; }
     .tip, .warn, .family { break-inside: avoid; }
     .toc a { font-size: 16pt; padding: 3mm 4mm; }
+    section.part { background: #fff; color: var(--ink); padding-top: 30mm; }
+    section.part .when { color: var(--sub); }
+    .part-label { color: #5d6b78; font-size: 16pt; }
+    .part-title { font-size: 30pt; color: #34424e; }
     .ring b { width: 9mm; height: 9mm; line-height: 9mm; font-size: 14pt; top: -4.5mm; left: -4.5mm; }
     .ring.br b { bottom: -4.5mm; right: -4.5mm; }
     a { color: inherit; }
@@ -279,6 +289,7 @@
     <li><a href="#phone"><span>9</span>電話の画面（履歴・連絡先・ダイヤル）</a></li>
     <li><a href="#help"><span>10</span>こまったとき</a></li>
     <li><a href="#family" class="fam"><span>11</span>ご家族の方へ：はじめの設定</a></li>
+    <li><a href="#adv" class="fam"><span>★</span>上級者編：アプリやボタンを自分好みに変える</a></li>
   </ul>
   <div class="tip">
     <strong>いちばん大事なこと</strong>
@@ -650,6 +661,261 @@
   <h3>アップデート</h3>
   <p>このアプリは自動では更新されません。新しい版が出たら、同じ手順で新しい APK をインストールしてください。設定はそのまま引き継がれます。</p>
   <p class="back"><a href="#toc">▲ もくじへ</a></p>
+</section>
+
+
+<section class="page part" id="adv">
+  <p class="part-label">上級者編</p>
+  <h2 class="part-title">アプリやボタンを<br>自分好みに変える</h2>
+  <p class="when">ご家族の方や、スマホに慣れた方向けの説明です。ホーム画面に出すアプリ、ネットリンク、簡単電話の登録や並べ替えができます。</p>
+  <ul class="toc">
+    <li><a href="#adv-menu" class="fam"><span>12</span>設定メニュー（歯車）</a></li>
+    <li><a href="#adv-add" class="fam"><span>13</span>よく使うアプリを登録する</a></li>
+    <li><a href="#adv-new" class="fam"><span>14</span>新しく入れたアプリが出ないとき</a></li>
+    <li><a href="#adv-order" class="fam"><span>15</span>並べ替え・移動・削除</a></li>
+    <li><a href="#adv-tabs" class="fam"><span>16</span>タブの名前と順番を変える</a></li>
+    <li><a href="#adv-links" class="fam"><span>17</span>ネットリンクを登録する</a></li>
+    <li><a href="#adv-easy" class="fam"><span>18</span>簡単電話の登録・編集</a></li>
+    <li><a href="#adv-backup" class="fam"><span>19</span>設定の保存と読み込み</a></li>
+  </ul>
+</section>
+
+<section class="page" id="adv-menu">
+  <h2><span class="no adv">12</span>設定メニュー（歯車）</h2>
+  <p class="when">ホーム画面右上の歯車を押すと、設定メニューが出ます。上級者編の操作は、ここから始められます。</p>
+  <div class="two">
+    <figure class="shot" style="--H:1024">
+      <img src="img/adv_menu.png" alt="設定メニュー" width="720" height="1024">
+      <span class="ring round" style="--x:600;--y:22;--w:94;--h:94"><b>1</b></span>
+      <span class="ring" style="--x:290;--y:120;--w:404;--h:258"><b>2</b></span>
+      <span class="ring br" style="--x:290;--y:398;--w:404;--h:208"><b>3</b></span>
+    </figure>
+    <div>
+      <ul class="legend">
+        <li><b>1</b><span>右上の<strong>歯車</strong>を押します。</span></li>
+        <li><b>2</b><span><strong>電話アプリの設定</strong>／<strong>簡単電話登録を編集</strong>／<strong>よく使うアプリを編集</strong>／<strong>ネットリンクを編集</strong></span></li>
+        <li><b>3</b><span><strong>設定を保存</strong>／<strong>設定を読み込む</strong>（「19」を見てください）</span></li>
+      </ul>
+      <p>いちばん下の「端末の設定を開く」は、スマホ本体の設定画面を開きます。</p>
+    </div>
+  </div>
+  <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
+</section>
+
+<section class="page" id="adv-add">
+  <h2><span class="no adv">13</span>よく使うアプリを登録する</h2>
+  <p class="when">ホーム画面の下の「よく使うアプリ」に、よく使うアプリを並べられます。タブごとに24個まで登録できます。</p>
+  <ol class="steps">
+    <li class="step">
+      <figure class="shot" style="--H:1440">
+        <img src="img/adv_organizer.png" alt="アプリの整理の画面" width="720" height="1440">
+        <span class="ring" style="--x:14;--y:100;--w:200;--h:90"><b>1</b></span>
+        <span class="ring br" style="--x:22;--y:198;--w:676;--h:96"><b>2</b></span>
+      </figure>
+      <div class="say">
+        <p class="big">「よく使うアプリ」の <span class="key k-blue">編集</span> を押します。</p>
+        <p>「アプリの整理」の画面が出ます。（設定メニューの「よく使うアプリを編集」からも開けます）</p>
+        <p><strong>1</strong>　上のタブで、追加したいタブを選びます。</p>
+        <p><strong>2</strong>　<span class="key k-blue">＋ アプリを追加</span> を押します。</p>
+      </div>
+    </li>
+    <li class="step">
+      <figure class="shot" style="--H:1440">
+        <img src="img/adv_picker.png" alt="アプリを選ぶ画面" width="720" height="1440">
+        <span class="ring" style="--x:22;--y:327;--w:676;--h:116"><b>3</b></span>
+        <span class="ring" style="--x:610;--y:648;--w:90;--h:196"><b>4</b></span>
+        <span class="ring br" style="--x:22;--y:1329;--w:676;--h:96"><b>5</b></span>
+      </figure>
+      <div class="say">
+        <p class="big">追加したいアプリにチェックを入れます。</p>
+        <p><strong>3</strong>　アプリが多いときは「アプリを検索」に名前を入れると、しぼりこめます。</p>
+        <p><strong>4</strong>　右の四角を押してチェックを入れます。いくつでも選べます。</p>
+        <p><strong>5</strong>　<span class="key k-blue">選択した〇個をまとめて追加</span> を押します。</p>
+      </div>
+    </li>
+    <li class="step">
+      <figure class="shot" style="--H:1440">
+        <img src="img/adv_organizer.png" alt="保存ボタン" width="720" height="1440">
+        <span class="ring" style="--x:604;--y:4;--w:116;--h:96"><b>6</b></span>
+      </figure>
+      <div class="say">
+        <p class="big">最後に、右上の <span class="key k-blue">保存</span> を押します。</p>
+        <p>ホーム画面に戻り、追加したアプリが「よく使うアプリ」に出ます。</p>
+          <div class="warn">
+      <strong>「保存」を忘れずに</strong>
+      <p>「保存」を押さずに左上の「←」で戻ると、追加や並べ替えは取り消されます。</p>
+    </div>
+    <div class="tip">
+      <strong>アプリがまだ1つもないタブ</strong>
+      <p>ホーム画面の「タップしてアプリを登録」を押しても、同じ「アプリの整理」の画面が開きます。</p>
+    </div>
+  
+      </div>
+    </li>
+  </ol>
+  <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
+</section>
+
+<section class="page" id="adv-new">
+  <h2><span class="no adv">14</span>新しく入れたアプリが出ないとき</h2>
+  <p class="when">かんたんホームを入れたあとに、Play ストアなどで新しいアプリをインストールした場合です。</p>
+  <div class="two">
+    <figure class="shot" style="--H:1440">
+      <img src="img/adv_organizer.png" alt="更新ボタン" width="720" height="1440">
+      <span class="ring" style="--x:372;--y:4;--w:156;--h:96"><b>1</b></span>
+      <span class="ring br" style="--x:22;--y:198;--w:676;--h:96"><b>2</b></span>
+    </figure>
+    <div>
+      <p class="big" style="font-weight:800">新しく入れたアプリは、すぐには「アプリを追加」の一覧に出ないことがあります。そのときは <span class="key k-blue">更新</span> を押してください。</p>
+      <ul class="legend">
+        <li><b>1</b><span>「アプリの整理」の画面の右上にある <span class="key k-blue">更新</span> を押します。スマホに入っているアプリを読み直します。少し時間がかかります。</span></li>
+        <li><b>2</b><span>読み直しが終わったら <span class="key k-blue">＋ アプリを追加</span> を押すと、新しいアプリが一覧に出ます。あとは「13」と同じです。</span></li>
+      </ul>
+      <p>アプリのアイコンが正しく出ないときや、アプリを消したあとも、<span class="key k-blue">更新</span> を押すと直ります。</p>
+    </div>
+  </div>
+  <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
+</section>
+
+<section class="page" id="adv-order">
+  <h2><span class="no adv">15</span>並べ替え・移動・削除</h2>
+  <p class="when">「アプリの整理」の画面で、アプリの順番を変えたり、別のタブへ移したり、消したりできます。</p>
+  <div class="two">
+    <figure class="shot" style="--H:1440">
+      <img src="img/adv_move.png" alt="移動または削除のメニュー" width="720" height="1440">
+      <span class="ring round" style="--x:30;--y:356;--w:126;--h:126"><b>1</b></span>
+      <span class="ring" style="--x:356;--y:386;--w:308;--h:332"><b>2</b></span>
+      <span class="ring br" style="--x:356;--y:834;--w:308;--h:92"><b>3</b></span>
+    </figure>
+    <div>
+      <ul class="legend">
+        <li><b>1</b><span><strong>並べ替え</strong>　左のアイコンを長押しして、そのまま上下に動かします。</span></li>
+        <li><b>2</b><span><strong>別のタブへ移す</strong>　右の「︙」を押して「〇〇へ移動」を選びます。</span></li>
+        <li><b>3</b><span><strong>消す</strong>　右の「︙」を押して「登録から削除」を選びます。ホーム画面から消えるだけで、アプリ自体はスマホに残ります。</span></li>
+      </ul>
+      <p>終わったら、右上の <span class="key k-blue">保存</span> を押してください。</p>
+    </div>
+  </div>
+  <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
+</section>
+
+<section class="page" id="adv-tabs">
+  <h2><span class="no adv">16</span>タブの名前と順番を変える</h2>
+  <p class="when">「よく使うアプリ」のタブ（例：メイン、連絡、便利）の名前と順番を変えられます。</p>
+  <div class="two">
+    <figure class="shot" style="--H:1440">
+      <img src="img/adv_tabnames.png" alt="タブ名・順番を編集" width="720" height="1440">
+      <span class="ring" style="--x:190;--y:404;--w:424;--h:150"><b>1</b></span>
+      <span class="ring" style="--x:122;--y:560;--w:66;--h:450"><b>2</b></span>
+      <span class="ring br" style="--x:468;--y:1112;--w:146;--h:96"><b>3</b></span>
+    </figure>
+    <div>
+      <p>「アプリの整理」の画面の右上、<strong>「保存」の左にあるボタン</strong>（線とえんぴつの形）を押すと、この画面が出ます。</p>
+      <ul class="legend">
+        <li><b>1</b><span>名前のところを押して、新しい名前を入れます（8文字まで）。</span></li>
+        <li><b>2</b><span>左の「⠿」を長押しして上下に動かすと、順番が変わります。</span></li>
+        <li><b>3</b><span><span class="key k-blue">変更</span> を押します。</span></li>
+      </ul>
+      <p>最後に「アプリの整理」の画面で <span class="key k-blue">保存</span> を押します。</p>
+    </div>
+  </div>
+  <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
+</section>
+
+<section class="page" id="adv-links">
+  <h2><span class="no adv">17</span>ネットリンクを登録する</h2>
+  <p class="when">よく見るホームページを、ボタンにしておけます。6個まで登録できます。</p>
+  <ol class="steps">
+    <li class="step">
+      <figure class="shot" style="--H:1024">
+        <img src="img/adv_links.png" alt="ネットリンクのボタン" width="720" height="1024">
+        <span class="ring" style="--x:478;--y:708;--w:217;--h:138"><b>1</b></span>
+      </figure>
+      <div class="say">
+        <p class="big">「電話」「メッセージ」のボタンの並びを、<strong>指で左へずらします</strong>。</p>
+        <p>ネットリンクのボタンが出ます。</p>
+        <p><strong>1</strong>　空いている <span class="key k-dark">リンク登録</span> を押します。</p>
+      </div>
+    </li>
+    <li class="step">
+      <figure class="shot" style="--H:1224">
+        <img src="img/adv_link_dialog.png" alt="ネットリンクを登録" width="720" height="1224">
+        <span class="ring" style="--x:146;--y:322;--w:428;--h:120"><b>2</b></span>
+        <span class="ring" style="--x:146;--y:454;--w:428;--h:118"><b>3</b></span>
+        <span class="ring br" style="--x:424;--y:602;--w:146;--h:96"><b>4</b></span>
+      </figure>
+      <div class="say">
+        <p><strong>2</strong>　<strong>ボタン名</strong>：ボタンに出す名前を入れます（例：ニュース）。</p>
+        <p><strong>3</strong>　<strong>URL</strong>：ホームページのアドレスを入れます。ブラウザでアドレスをコピーして、ここに貼り付けると簡単です。</p>
+        <p><strong>4</strong>　<span class="key k-blue">保存</span> を押します。</p>
+          <div class="tip">
+      <strong>直すとき・消すとき</strong>
+      <p>登録したボタンを<strong>長押し</strong>すると「ネットリンクを編集」が出ます。名前やURLを直すか、<span class="key k-red">削除</span> を押します。設定メニューの「ネットリンクを編集」からも直せます。</p>
+    </div>
+  
+      </div>
+    </li>
+  </ol>
+  <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
+</section>
+
+<section class="page" id="adv-easy">
+  <h2><span class="no adv">18</span>簡単電話の登録・編集</h2>
+  <p class="when">ホーム画面の赤いボタン（簡単電話）に、家族などを12人まで登録できます。1画面に6人、指で左へずらすと次の6人が出ます。</p>
+  <ol class="steps">
+    <li class="step">
+      <figure class="shot" style="--H:1024">
+        <img src="img/adv_links.png" alt="簡単電話の登録ボタン" width="720" height="1024">
+        <span class="ring" style="--x:472;--y:480;--w:224;--h:198"><b>1</b></span>
+      </figure>
+      <div class="say">
+        <p class="big">空いている <span class="key k-dark">登録</span> のボタンを押します。</p>
+        <p>2ページ目（7人目から）に登録するときは、赤いボタンの並びを指で左へずらしてから押します。</p>
+      </div>
+    </li>
+    <li class="step">
+      <figure class="shot" style="--H:1440">
+        <img src="img/adv_easy_register.png" alt="簡単電話登録" width="720" height="1440">
+        <span class="ring" style="--x:10;--y:1240;--w:700;--h:196"><b>2</b></span>
+      </figure>
+      <div class="say">
+        <p class="big">登録のしかたを選びます。</p>
+        <p><strong>電話帳から選ぶ</strong>　連絡先に入っている人から選びます。</p>
+        <p><strong>名前と番号を手入力</strong>　名前と電話番号を自分で入れます。</p>
+          <div class="tip">
+      <strong>直す・消す・並べ替える</strong>
+      <p>登録したボタンを<strong>長押し</strong>すると、同じ画面が出ます。登録し直すか「この登録を削除」を押します。<br>
+      順番を変えるときは、「簡単電話」の右上の <span class="key k-blue">登録・編集</span>（設定メニューの「簡単電話登録を編集」と同じ）を押します。1番〜12番の一覧が出るので、右のハンドルを長押しして上下に動かします。一覧の番号を押して、登録や変更をすることもできます。</p>
+    </div>
+  
+      </div>
+    </li>
+  </ol>
+  <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
+</section>
+
+<section class="page" id="adv-backup">
+  <h2><span class="no adv">19</span>設定の保存と読み込み</h2>
+  <p class="when">簡単電話の登録、よく使うアプリ、タブ名、ネットリンクなどの設定を、ファイルにしておけます。</p>
+  <h3>設定を保存（控えを作る）</h3>
+  <ol class="plain">
+    <li>歯車 → <strong>設定を保存</strong> を押します。</li>
+    <li>保存先（「ダウンロード」など）を選んで「保存」を押します。「YFかんたんホーム設定_…」という名前のファイルができます。</li>
+  </ol>
+  <h3>設定を読み込む（元に戻す）</h3>
+  <ol class="plain">
+    <li>歯車 → <strong>設定を読み込む</strong> を押します。</li>
+    <li>保存しておいた設定ファイルを選びます。「設定を読み込みました」と出たら完了です。</li>
+  </ol>
+  <div class="tip">
+    <strong>こんなときに便利です</strong>
+    <p>スマホを買いかえたとき、アプリを入れ直したとき、家族のスマホに同じ設定をしたいとき。設定ファイルをメールやパソコンで新しいスマホに移してから読み込みます。</p>
+  </div>
+  <div class="warn">
+    <strong>ご注意</strong>
+    <p>読み込むと、今の設定はファイルの内容に置きかわります。</p>
+  </div>
+  <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
 </section>
 
 <footer>
