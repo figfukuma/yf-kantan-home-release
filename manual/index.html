@@ -440,6 +440,10 @@
         <p class="big">黄色いカードを押します。</p>
         <p>だれから届いたか、何が書いてあるかが、カードに大きく出ています。</p>
         <p>読むだけで返事をしないときは、右上の <span class="key k-dark">×</span> を押すとカードが消えます。</p>
+        <div class="tip">
+          <strong>届いたときの音</strong>
+          <p>ベルが「ピンポーン」と鳴って、<span class="voice">「伊東さんからメッセージが届きました」</span>と声でお知らせします。音の回数は変えられます（<a href="#adv-alert">「22」</a>を見てください）。</p>
+        </div>
       </div>
     </li>
     <li class="step">
@@ -608,7 +612,7 @@
 
 <section class="page" id="paypay">
   <h2><span class="no">10</span>PayPayで払いたい</h2>
-  <p class="when">PayPayアプリが入っているスマホでは、ホーム画面にPayPayのボタンが2つ出ます。お店で、PayPayの支払い画面をすぐに開けます。</p>
+  <p class="when">PayPayアプリが入っているスマホでは、ホーム画面にPayPayのボタンが2つ出ます。押すと、PayPayの支払い画面がすぐに開きます。</p>
   <ol class="steps">
     <li class="step">
       <figure class="shot" style="--H:644">
@@ -624,22 +628,11 @@
       </div>
     </li>
     <li class="step">
-      <figure class="shot" style="--H:710">
-        <img src="img/paypay_dialog.png" alt="PayPayを開く前の確認" width="720" height="710">
-        <span class="ring br" style="--x:286;--y:568;--w:330;--h:94"><b>3</b></span>
-      </figure>
       <div class="say">
-        <p>何をすればよいかが、大きな字で出ます。</p>
-        <p class="big"><strong>3</strong>　<span class="key k-red">PayPayを開く</span> を押します。</p>
-        <p>まちがえたときは「やめる」を押します。</p>
-      </div>
-    </li>
-    <li class="step">
-      <div class="say">
-        <p class="big">PayPayの画面が開きます。</p>
+        <p class="big">ボタンを押すと、すぐにPayPayの画面が開きます。</p>
         <p><strong>バーコードを見せる</strong>　画面に出たバーコードを、お店の人に見せます。お店の人が読み取ると、支払いが終わります。</p>
         <p><strong>QRコードを読む</strong>　カメラが開くので、お店のQRコードを画面の四角に入れます。PayPayの画面の案内どおりに金額を入れて、支払います。</p>
-        <p>終わったら、スマホのいちばん下の「●」を押すと、ホーム画面に戻ります。</p>
+        <p>まちがえて開いたときや、終わったときは、スマホのいちばん下の「●」を押すと、ホーム画面に戻ります。</p>
         <div class="warn">
           <strong>ご注意</strong>
           <p>お金の支払いは、PayPayの画面で行います。このアプリが勝手に支払うことはありません。PayPayのパスワードや暗証番号は、だれにも教えないでください。</p>
@@ -668,6 +661,8 @@
     <dd><span class="key k-purple">もう一度話す</span> を押して、少しゆっくり話してください。まわりが静かだと、よく聞き取れます。</dd>
     <dt>メッセージが送れない</dt>
     <dd>電波が届かないところ（圏外）では送れません。画面に理由が出るので、場所を変えてもう一度 <span class="key k-green">送信する</span> を押してください。</dd>
+    <dt>メッセージが届いても気づかない</dt>
+    <dd>ベルや声の回数を増やせます。<a href="#adv-alert">「メッセージの着信音」</a>を見てください（ご家族の方に頼んでください）。マナーモードのときは鳴りません。</dd>
     <dt>「許可しますか？」と出た</dt>
     <dd>このアプリが電話やマイクを使うための確認です。<strong>「許可」</strong>を押してください。</dd>
     <dt>簡単電話のボタンが灰色で押せない</dt>
@@ -730,6 +725,7 @@
     <li><a href="#adv-easy" class="fam"><span>19</span>簡単電話の登録・編集</a></li>
     <li><a href="#adv-backup" class="fam"><span>20</span>設定の保存と読み込み</a></li>
     <li><a href="#adv-lock" class="fam"><span>21</span>スワイプロック（画面が横に動かないようにする）</a></li>
+    <li><a href="#adv-alert" class="fam"><span>22</span>メッセージの着信音（ベルと声の回数）</a></li>
   </ul>
 </section>
 
@@ -737,22 +733,23 @@
   <h2><span class="no adv">13</span>設定メニュー（歯車）</h2>
   <p class="when">ホーム画面右上の歯車を押すと、設定メニューが出ます。上級者編の操作は、ここから始められます。</p>
   <div class="two">
-    <figure class="shot" style="--H:1024">
-      <img src="img/adv_menu.png" alt="設定メニュー" width="720" height="1024">
+    <figure class="shot" style="--H:1004">
+      <img src="img/adv_menu.png" alt="設定メニュー" width="720" height="1004">
       <span class="ring round" style="--x:600;--y:22;--w:94;--h:94"><b>1</b></span>
-      <span class="ring" style="--x:290;--y:120;--w:404;--h:258"><b>2</b></span>
-      <span class="ring" style="--x:290;--y:378;--w:404;--h:96"><b>3</b></span>
-      <span class="ring br" style="--x:290;--y:496;--w:404;--h:208"><b>4</b></span>
+      <span class="ring" style="--x:290;--y:120;--w:404;--h:256"><b>2</b></span>
+      <span class="ring" style="--x:290;--y:376;--w:404;--h:294"><b>3</b></span>
+      <span class="ring br" style="--x:290;--y:698;--w:404;--h:196"><b>4</b></span>
     </figure>
     <div>
       <ul class="legend">
         <li><b>1</b><span>右上の<strong>歯車</strong>を押します。</span></li>
         <li><b>2</b><span><strong>電話アプリの設定</strong>／<strong>簡単電話登録を編集</strong>／<strong>よく使うアプリを編集</strong>／<strong>ネットリンクを編集</strong></span></li>
-        <li><b>3</b><span><strong>スワイプロック</strong>　画面が横に動かないようにします（「21」を見てください）</span></li>
+        <li><b>3</b><span><strong>メッセージの着信音</strong>　メッセージが届いたときのベルと声の回数を変えます（「22」を見てください）<br>
+        <strong>PayPayボタン</strong>　PayPayのボタンを出す・消す（PayPayが入っているスマホだけ。「10」を見てください）<br>
+        <strong>スワイプロック</strong>　画面が横に動かないようにします（「21」を見てください）</span></li>
         <li><b>4</b><span><strong>設定を保存</strong>／<strong>設定を読み込む</strong>（「20」を見てください）</span></li>
       </ul>
       <p>いちばん下の「端末の設定を開く」は、スマホ本体の設定画面を開きます。</p>
-      <p>PayPayが入っているスマホでは「PayPayボタン：表示／非表示」も出ます（「10」を見てください）。</p>
     </div>
   </div>
   <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
@@ -979,10 +976,10 @@
   <p class="when">指が画面を横になでてしまい、簡単電話やボタンが別のページに変わって困るときに使います。オンにすると、ホーム画面が横に動かなくなります。</p>
   <ol class="steps">
     <li class="step">
-      <figure class="shot" style="--H:1024">
-        <img src="img/adv_menu.png" alt="設定メニューのスワイプロック" width="720" height="1024">
+      <figure class="shot" style="--H:1004">
+        <img src="img/adv_menu.png" alt="設定メニューのスワイプロック" width="720" height="1004">
         <span class="ring round" style="--x:600;--y:22;--w:94;--h:94"><b>1</b></span>
-        <span class="ring br" style="--x:290;--y:378;--w:404;--h:96"><b>2</b></span>
+        <span class="ring br" style="--x:290;--y:572;--w:404;--h:98"><b>2</b></span>
       </figure>
       <div class="say">
         <p><strong>1</strong>　右上の<strong>歯車</strong>を押します。</p>
@@ -1013,6 +1010,39 @@
       </div>
     </li>
   </ol>
+  <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
+</section>
+
+<section class="page" id="adv-alert">
+  <h2><span class="no adv">22</span>メッセージの着信音（ベルと声の回数）</h2>
+  <p class="when">スマホによっては、メッセージが届いたときの音が小さかったり、短かったりして気づきにくいことがあります。このアプリは、はっきりしたベルの音と声でお知らせします。</p>
+  <ol class="steps">
+    <li class="step">
+      <figure class="shot" style="--H:1035">
+        <img src="img/adv_alert.png" alt="メッセージの着信音の設定" width="720" height="1035">
+        <span class="ring" style="--x:104;--y:357;--w:512;--h:148"><b>2</b></span>
+        <span class="ring" style="--x:104;--y:510;--w:512;--h:194"><b>3</b></span>
+        <span class="ring" style="--x:104;--y:806;--w:512;--h:96"><b>4</b></span>
+        <span class="ring br" style="--x:452;--y:930;--w:164;--h:100"><b>5</b></span>
+      </figure>
+      <div class="say">
+        <p><strong>1</strong>　右上の<strong>歯車</strong>を押し、<span class="key k-dark">メッセージの着信音</span> を押します（「13」の図の3）。</p>
+        <p class="big"><strong>2</strong>　<strong>ベル</strong>の回数を <span class="key k-dark">－</span> <span class="key k-dark">＋</span> で決めます。</p>
+        <p class="big"><strong>3</strong>　<strong>声</strong>の回数を決めます。</p>
+        <p>声は<span class="voice">「伊東さんからメッセージが届きました」</span>のように、送った人の名前を言います。連絡先に入っていない人のときは<span class="voice">「メッセージが届きました」</span>と言います。</p>
+        <p><strong>4</strong>　<span class="key k-dark">試しに鳴らす</span> で音を確かめられます（試しのときは名前を言いません）。</p>
+        <p><strong>5</strong>　<span class="key k-blue">保存</span> を押すと完了です。</p>
+      </div>
+    </li>
+  </ol>
+    <div class="tip">
+      <strong>はじめの設定</strong>
+      <p>ベル2回、声1回です。どちらも 0〜5回 にできます。両方「鳴らさない」にすると、スマホの通知音でお知らせします。</p>
+    </div>
+    <div class="tip">
+      <strong>鳴らないとき</strong>
+      <p>マナーモード（バイブ・サイレント）、おやすみモード、電話中は鳴りません。音の大きさは、スマホの「通知の音量」で変わります。</p>
+    </div>
   <p class="back"><a href="#adv">▲ 上級者編のもくじへ</a></p>
 </section>
 
