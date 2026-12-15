@@ -268,7 +268,7 @@
   <p class="app">YFかんたんホーム</p>
   <h1>つかいかた</h1>
   <p>電話とメッセージを、大きなボタンでかんたんに</p>
-  <p class="ver">1.2.11 版</p>
+  <p class="ver">1.2.12 版</p>
   <p class="pdf-link"><a href="YFkantanHome-manual.pdf">印刷用（PDF）はこちら</a></p>
 </header>
 
@@ -281,7 +281,7 @@
     <li><a href="#home"><span>1</span>ホーム画面のみかた</a></li>
     <li><a href="#easy"><span>2</span>家族に電話したい（簡単電話）</a></li>
     <li><a href="#ai"><span>3</span>声で電話をかけたい（AI電話）</a></li>
-    <li><a href="#incoming"><span>4</span>電話がかかってきた</a></li>
+    <li><a href="#incoming"><span>4</span>電話がかかってきた・出られなかった</a></li>
     <li><a href="#msg"><span>5</span>メッセージが届いた</a></li>
     <li><a href="#voice"><span>6</span>返事を声で書きたい</a></li>
     <li><a href="#text"><span>7</span>返事を文字で書きたい</a></li>
@@ -425,6 +425,25 @@
     <strong>この画面が出ないとき（ご家族の方へ）</strong>
     <p>「12 ご家族の方へ」の「電話アプリの設定」をしてください。</p>
   </div>
+  <h3 id="missed">出られなかったとき（不在着信）</h3>
+  <ol class="steps">
+    <li class="step">
+      <figure class="shot" style="--H:900">
+        <img src="img/home_missed.png" alt="ホーム画面に出た不在着信" width="720" height="900">
+        <span class="ring" style="--x:14;--y:166;--w:693;--h:312"><b>1</b></span>
+      </figure>
+      <div class="say">
+        <p class="big">出られなかった電話は、ホーム画面に黄色いカードで出ます。</p>
+        <p>だれからかかってきたか、何回かかってきたかが、カードに大きく出ています。</p>
+        <p>かけ直すときは、カードの <span class="key k-green">タップして電話する</span> を押します。「電話しますか？」と出たら <span class="key k-green">電話する</span> を押します。</p>
+        <p>かけ直さないときは、右上の <span class="key k-dark">×</span> を押すとカードが消えます。</p>
+        <div class="tip">
+          <strong>カードが自然に消えるとき</strong>
+          <p>その人と電話で話したとき（こちらからかけ直したときや、もう一度かかってきて出たとき）は、カードは自然に消えます。7日たったときも消えます。</p>
+        </div>
+      </div>
+    </li>
+  </ol>
   <p class="back"><a href="#toc">▲ もくじへ</a></p>
 </section>
 
@@ -669,6 +688,8 @@
     <dd><span class="key k-purple">もう一度話す</span> を押して、少しゆっくり話してください。まわりが静かだと、よく聞き取れます。</dd>
     <dt>声で入力すると、話している途中で止まってしまう</dt>
     <dd>設定を「押している間」にすると、ボタンを押している間ずっと聞き取ります。<a href="#adv-voice">「23」</a>を見てください（ご家族の方に頼んでください）。</dd>
+    <dt>電話に出られなかった</dt>
+    <dd>ホーム画面に黄色いカードで「不在着信」と出ます。<span class="key k-green">タップして電話する</span> を押すと、かけ直せます（<a href="#missed">「4」</a>を見てください）。</dd>
     <dt>メッセージが送れない</dt>
     <dd>電波が届かないところ（圏外）では送れません。画面に理由が出るので、場所を変えてもう一度 <span class="key k-green">送信する</span> を押してください。</dd>
     <dt>メッセージが届いても気づかない</dt>
