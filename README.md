@@ -34,6 +34,10 @@
 
 ## インストール方法
 
+👪 **[ご家族向け 導入3ステップ（図つき）](https://figfukuma.github.io/yf-kantan-home-release/manual/install.html)**　安全性とGoogle Playにない理由も書いています。
+
+🎬 [30秒の紹介動画](https://figfukuma.github.io/yf-kantan-home-release/manual/demo.mp4)
+
 Google Play 以外からのインストールになるため、はじめに少し設定が必要です。
 ご家族の方が設定してあげると安心です。
 

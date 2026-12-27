@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ご家族向け 導入3ステップ｜YFかんたんホーム</title>
+<meta name="description" content="親のAndroidスマホにYFかんたんホームを入れる手順を、図で説明します。安全性とGoogle Playにない理由も書いています。">
+<style>
+#yfi{--blue:#1871bd;--red:#d32f2f;--green:#16884f;--line:#cfd7de;color:#1a1a1a;background:#fff;font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;font-size:18px;line-height:1.8;max-width:900px;margin:0 auto;padding:16px}
+#yfi *{box-sizing:border-box}
+#yfi h1{font-size:32px;line-height:1.4;margin:8px 0}
+#yfi h2{font-size:25px;line-height:1.4;margin:44px 0 12px;padding-top:16px;border-top:3px solid var(--blue)}
+#yfi h3{font-size:20px;margin:20px 0 6px}
+#yfi a{color:#0b5a9c}
+#yfi .btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;padding:12px 26px;border-radius:10px;text-decoration:none}
+#yfi .safe{background:#eaf4ea;border-radius:12px;padding:16px 20px;margin:20px 0}
+#yfi .safe ul{margin:6px 0 0;padding-left:1.3em}
+#yfi .note{background:#fff6d6;border-radius:12px;padding:14px 20px;margin:16px 0}
+#yfi .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin:16px 0}
+#yfi .cap{font-weight:700;margin:0 0 8px}
+#yfi .phone{border:5px solid #22303b;border-radius:22px;height:300px;overflow:hidden;background:#eef1f4;padding:16px;font-size:15px;line-height:1.6;display:flex;flex-direction:column;justify-content:center}
+#yfi .card{background:#fff;border-radius:16px;padding:16px}
+#yfi .card p{margin:0 0 8px}
+#yfi .acts{display:flex;justify-content:flex-end;gap:14px;align-items:center;color:#0b5a9c;font-weight:700}
+#yfi .hit{outline:4px solid var(--red);outline-offset:4px;border-radius:6px;padding:0 6px}
+#yfi .sw{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#yfi .sw i{flex:none;width:46px;height:26px;border-radius:13px;background:var(--blue);position:relative}
+#yfi .sw i::after{content:"";position:absolute;right:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+#yfi .small{font-size:15px;color:#4a5560}
+#yfi code{overflow-wrap:anywhere;font-size:14px}
+#yfi img.shot{width:100%;max-width:260px;border:5px solid #22303b;border-radius:22px;display:block}
+@media print{#yfi .phone,#yfi .row>div{break-inside:avoid}}
+</style></head><body style="margin:0">
+<div id="yfi">
+<h1>ご家族向け 導入3ステップ</h1>
+<p>親御さんのAndroidスマホに「YFかんたんホーム」を入れる手順です。設定するスマホを手元に置いて、上から順に進めてください。</p>
+<div class="safe"><strong>先に、安全性について</strong>
+<ul>
+<li><strong>アプリに通信する機能がありません。</strong>インターネット接続の権限を持たないため、連絡先やメッセージを開発者へ送ることはできません。</li>
+<li><strong>広告もアクセス解析も入っていません。</strong></li>
+<li><strong>ウイルス検査済みです。</strong>1.2.14版をMicrosoft Defenderで検査し、脅威は見つかりませんでした（2026年12月27日）。</li>
+</ul>
+<p class="small" style="margin:8px 0 0">声の入力では、スマホに入っている音声認識（多くはGoogle）が音声を処理します。詳しくは<a href="https://yfkantan.com/privacy-policy/">プライバシーポリシー</a>をご覧ください。</p></div>
+
+<h2>ステップ1　ダウンロードする</h2>
+<p>設定するスマホのブラウザで下のボタンを押し、「Assets」の中の <strong>yf-kantan-home-（版の番号）.apk</strong> を押します。Android 6.0以上で使えます。</p>
+<p><a class="btn" href="https://github.com/figfukuma/yf-kantan-home-releases/releases/latest">配布ページを開く</a></p>
+<p class="small">「有害なファイルの可能性があります」と出ることがあります。Google Play以外から入れるファイルに出る確認です。上の配布ページから入手したことを確かめてから進んでください。</p>
+
+<h2>ステップ2　インストールを許可する</h2>
+<p>ダウンロードしたファイルを開くと、次の順に画面が出ます。図はイメージです。言葉や見た目は機種によって少し違います。</p>
+<div class="row">
+<div><p class="cap">① 「設定」を押す</p><div class="phone"><div class="card"><p>セキュリティ上の理由から、この提供元からの不明なアプリをインストールすることはできません。</p><div class="acts"><span>キャンセル</span><span class="hit">設定</span></div></div></div></div>
+<div><p class="cap">② 許可をオンにして、戻る</p><div class="phone"><div class="card"><p><strong>不明なアプリのインストール</strong></p><p>Chrome</p><div class="sw hit"><span>この提供元のアプリを許可</span><i></i></div></div></div></div>
+<div><p class="cap">③ 「インストール」を押す</p><div class="phone"><div class="card"><p><strong>YFかんたんホーム</strong></p><p>このアプリをインストールしますか？</p><div class="acts"><span>キャンセル</span><span class="hit">インストール</span></div></div></div></div>
+</div>
+<div class="note"><strong>Play プロテクトの確認が出たら</strong><br>「詳細」を押すと、続けてインストールできる場合があります。Play プロテクト自体をオフにする必要はありません。<br>終わったら、②の許可はオフに戻しておくと安心です。</div>
+
+<h2>ステップ3　ホームアプリにする</h2>
+<div class="row">
+<div><p class="cap">① ホームボタンを押し、「YFかんたんホーム」と「常時」を選ぶ</p><div class="phone"><div class="card"><p><strong>ホームアプリを選択</strong></p><p class="hit">YFかんたんホーム</p><p style="margin-top:12px">もとのホーム</p><div class="acts"><span>1回のみ</span><span class="hit">常時</span></div></div></div></div>
+<div><p class="cap">② この画面が出たら完了</p><img class="shot" src="img/home.png" alt="YFかんたんホームのホーム画面"></div>
+</div>
+<p>選ぶ画面が出ないときは、スマホの「設定」→「アプリ」→「標準のアプリ」→「ホームアプリ」で選びます。</p>
+<h3>続けて設定すると便利なこと</h3>
+<ul>
+<li><strong>大きな着信画面を使う：</strong>右上の歯車→「電話アプリの設定」</li>
+<li><strong>SMSをこのアプリで読む：</strong>「メッセージ」→「標準のSMSアプリにする」。画像付きのメッセージ（MMS）は表示できません。</li>
+<li><strong>家族の番号を登録する：</strong>「簡単電話」の「登録・編集」</li>
+</ul>
+<div class="note"><strong>電話やSMSの設定が進まないとき（Android 13以降）</strong><br>スマホの「設定」→「アプリ」→「YFかんたんホーム」→右上の「︙」→「制限付き設定を許可」を押してから、もう一度お試しください。</div>
+
+<h2>よくある質問</h2>
+<h3>なぜGoogle Playにないのですか？</h3>
+<p>電話とSMSを大きな画面でまとめて使えることが、このアプリの中心です。Google Playは電話やSMSの権限を使うアプリに厳しい条件を設けているため、機能を減らさず、公式サイトから配布する方法を選びました。個人での利用は無料です。</p>
+<h3>元の画面に戻せますか？</h3>
+<p>戻せます。「設定」→「アプリ」→「標準のアプリ」で、ホーム・電話・SMSをそれぞれ元のアプリに変えます。アンインストールすると、簡単電話の登録などアプリ内のデータは消えます。</p>
+<h3>更新はどうしますか？</h3>
+<p>自動では更新されません。新しい版を同じ手順で上から入れてください。設定は引き継がれます。</p>
+<h3>本物のファイルか確かめられますか？</h3>
+<p>1.2.14版のSHA-256は次のとおりです。配布ページに表示される値とも照合できます。<br><code>63ec2c18f11e8c15cf1a242c1c3003306a100e9c9dbeb6c44ebdb406af244343</code></p>
+<p>使い方は<a href="https://yfkantan.com/manual/">マニュアル</a>へ。困ったときは <a href="mailto:yfkantan@gmail.com">yfkantan@gmail.com</a> までご連絡ください。</p>
+</div></body></html>
